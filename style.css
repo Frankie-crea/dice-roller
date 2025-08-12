@@ -1,0 +1,47 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+
+.container{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    background-color: beige;
+    height: auto;
+    width: auto;
+    display: inline-block;
+    margin: 20px;
+}
+label{
+    font-weight: bold;
+}
+#Dicenum{
+    font-weight: bold;
+    font-size: large;
+    text-align: center;
+}
+.button{
+    font-size: 0.9em;
+    border: none;
+    background-color: hsl(0, 60%, 51%);
+    color: white;
+    border-radius: 10px;
+
+
+}
+.button:hover{
+    background-color: hsl(0, 76%, 57%);
+}
+.button:active{
+    background-color: hsl(0, 60%, 67%);
+}
+#NumOfDice{
+    margin: 20px;
+
+}
+#DiceImg img{
+    width: 100px;
+    margin: 20px;
+    padding: 10px;
+}
